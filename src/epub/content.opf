@@ -40,12 +40,12 @@
 		<dc:subject id="subject-1">Gothic fiction (Literary genre)</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008020084</meta>
-		<meta property="schema:genre">Horror</meta>
 		<meta property="schema:genre">Fiction</meta>
+		<meta property="schema:genre">Horror</meta>
 		<meta property="schema:abstract">A woman discovers the dark past of an old, haunted castle.</meta>
 		<dc:description>
 			&lt;p&gt;On a dark and stormy night, a mysterious woman on the run knocks on a cottage on the grounds of the Castle of Wolfenbach. Referred to the main castle, the woman and her servant are granted respite, protection, and hospitality with only the warning to not visit the haunted wing. Doubting the veracity of supernatural occurrences, the woman braves the tales of rattling chains and bereft moaning. Her courage unveils haunting family secrets carefully maintained for over a decade. The revelation entwines with her fate, following her across continents as she carefully teeters between hope and despair, fleeing from her past to find a future.&lt;/p&gt;
-			&lt;p&gt;&lt;i&gt;The Castle of Wolfenbach&lt;/i&gt; was listed as one of the recommended “horrid novels” in &lt;a href="https://standardebooks.org/ebooks/jane-austen"&gt;Jane Austen’s&lt;/a&gt; &lt;a href="https://standardebooks.org/ebooks/jane-austen/northanger-abbey"&gt;&lt;i&gt;Northanger Abbey&lt;/i&gt;&lt;/a&gt; to demonstrate the interest across demographics of Gothic novel's imagry and themes.&lt;/p&gt;
+			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/eliza-parsons"&gt;Eliza Parsons&lt;/a&gt; turned to writing Gothic fiction, a popular genre at the time, to support herself and her children after the deaths of her husband and sons. Her seventh work and arguably the best well-known, &lt;i&gt;The Castle of Wolfenbach&lt;/i&gt; (along with her 1796 novel, <i>The Mysterious Warning</i>) was listed as one of the recommended “horrid novels” in &lt;a href="https://standardebooks.org/ebooks/jane-austen"&gt;Jane Austen’s&lt;/a&gt; &lt;a href="https://standardebooks.org/ebooks/jane-austen/northanger-abbey"&gt;&lt;i&gt;Northanger Abbey&lt;/i&gt;&lt;/a&gt; to demonstrate the interest across demographics of Gothic novel's imagery and themes.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.net.au/ebooks06/0606211h.html</dc:source>
